@@ -1,5 +1,7 @@
 # 🌸 Her Garden: "she loves flowers… so I coded her a garden that never wilts"
 
+**Live:** https://her-garden-six.vercel.app · https://defryno.github.io/her-garden/
+
 A 20-second 3D reel made **entirely with code**: React + Three.js (React Three Fiber).
 
 - The camera spirals down from the sky into a valley of flowers.
